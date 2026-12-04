@@ -1,0 +1,20 @@
+{
+  "width": 2160,
+  "height": 3840,
+  "fps": 60.0,
+  "codec": "hevc",
+  "transfer": "arib-std-b67",
+  "duration": 71.716667,
+  "has_audio": true,
+  "size_mb": 202.2,
+  "model": "medium.en",
+  "language": "en",
+  "audio_mean_db": -28.8,
+  "audio_peak_db": -7.5,
+  "words": 220,
+  "warnings": [
+    "HDR (iPhone) source: converted to standard range.",
+    "5 low-confidence words (check names/jargon): Number(w88), one,(w89), Number(w158), three,(w159), keys.(w177)"
+  ],
+  "hdr_mode": "tonemap"
+}
